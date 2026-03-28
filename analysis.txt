@@ -1,0 +1,13 @@
+This is the analysis of the social media release data.
+
+The data consists of 6 columns: ['id', 'news_headline', 'news_headline_ground_truth', 'post', 'majority_votes', 'class_label'] with a
+total dataset of 89,738.
+- The ID column is chronological starting from 1 - 89,738
+- The news_headlines are duplicated for multiple posts.
+- There is one missing post at index 7474 with a label of True
+- There are 37,859 True labels and 51,879 False labels
+
+
+Experimentation
+with stop words, without stop words
+post + newsheadline, only post
